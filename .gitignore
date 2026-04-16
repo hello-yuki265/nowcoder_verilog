@@ -1,0 +1,7 @@
+work/
+*.vcd
+*.vvp
+*.view
+transcript
+
+
